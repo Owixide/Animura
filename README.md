@@ -111,7 +111,7 @@
 
 ### Вы можете поддержать меня, подписавшись на мой Telegram канал: https://t.me/KernelaStudio.
 
-### Прямое общение: https://t.me/Mr_Zefy.
+### Прямое общение: https://t.me/Zefratin.
 
 ## Прошу, не забудьте прочесть лицензионный документ.
 
@@ -230,6 +230,6 @@ Currently, the program lacks a built-in feature to terminate itself automaticall
 
 ### You can support me by subscribing to my Telegram channel: https://t.me/KernelaStudio.
 
-### Direct contact: https://t.me/Mr_Zefy.
+### Direct contact: https://t.me/Zefratin.
 
 ## Please ensure you read the license agreement.
